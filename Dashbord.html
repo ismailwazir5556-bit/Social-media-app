@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="protected" data-nav="dashboard">
+    <div class="shell">
+    <aside id="nav"></aside>
+    <main class="content">
+        <section class="page-head">
+            <h1 id="welcomeUser">Welcome</h1>
+            <p>Write a post and choose who can see it.</p>
+        </section>
+
+        <div class="stats">
+            <div class="stat"><b id="statTotal">0</b><span>Total posts</span></div>
+            <div class="stat"><b id="statPublic">0</b><span>Public</span></div>
+            <div class="stat"><b id="statPrivate">0</b><span>Private</span></div>
+        </div>
+
+        <form class="card" id="postForm">
+            <h2>New post</h2>
+            <div class="field"><label for="postTitle">Title</label>
+                <input type="text" id="postTitle" required></div>
+            <div class="field"><label for="description">Description</label>
+                <textarea id="description" required></textarea></div>
+            <div class="row">
+                <div class="field"><label for="privacy">Who can see it</label>
+                    <select id="privacy">
+                        <option value="public">Public: everyone</option>
+                        <option value="private">Private: only me</option>
+                    </select></div>
+                <button type="submit">Publish</button>
+            </div>
+        </form>
+
+        <h2 class="section-title">My posts</h2>
+        <div class="feed" id="showPosts"></div>
+    </main>
+    </div>
+    <script src="app.js"></script>
+    <script src="Dashbord.js"></script>
+</body>
+</html>

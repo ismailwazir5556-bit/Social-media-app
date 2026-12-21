@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log in</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="auth">
+    <main class="auth">
+        <div class="card">
+            <h1>Welcome back</h1>
+            <p class="sub">Log in to see your posts.</p>
+            <form id="loginForm">
+                <div class="field"><label for="email">Email</label>
+                    <input type="email" id="email" autocomplete="email" required></div>
+                <div class="field"><label for="password">Password</label>
+                    <input type="password" id="password" autocomplete="current-password" required></div>
+                <p class="error" id="error" role="alert" hidden></p>
+                <button type="submit" class="full">Log in</button>
+            </form>
+        </div>
+        <p class="switch">New here? <a href="signup.html">Create an account</a></p>
+    </main>
+    <script src="app.js"></script>
+    <script src="login.js"></script>
+</body>
+</html>
